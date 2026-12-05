@@ -77,7 +77,7 @@ for i = 1:4
   end
   q(end) = q(end-1);
 
-  % numbers for the report
+  % numbers for report
   fprintf('Patient %d: lowest glucose %.3f, highest %.3f, %d pulses overnight\n', ...
           i, min(y), max(y), n_pulses);
 
