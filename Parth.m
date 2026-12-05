@@ -6,9 +6,9 @@
 %   y < 0.925           -> pump on for a short pulse of length tau
 %   0.925 <= y <= 1.175 -> keep the previous state
 %
-% the pump can't stay on for the whole 5 min between readings, since at
+% the pump can't stay on for 5 min between readings, since at
 % 100 g/(L*hr) glucose would rise by about 8 g/L before the next reading.
-% we pick tau so one pulse adds about 0.25 g/L, the width of the band:
+% we pick tau so one pulse adds about 0.25 g/L (goes from 0.925 to 1.175):
 %   100 g/(L*hr) * tau = 0.25 g/L  ->  tau = 0.0025 hr = 9 s
 
 % from problem statement
@@ -42,7 +42,7 @@ for i = 1:4
 
   pulse_end = -1;   % time the current pulse ends (no pulse at the start)
   next_read = 0;    % time of next sensor reading
-  n_pulses  = 0;    % count pulses for the report
+  n_pulses  = 0;    % count pulses for report
 
   for k = 1:N
 
