@@ -6,7 +6,7 @@ gamma = [0.25,0.15,0.22,0.2]; % (g/(hr*units))
 eta = [1.2,0.8,1.1,1.5]; % (1/hr) 
 
 % define range of relevant frequencies
-w = logspace(-2,3,1000); % rad/hr
+w = logspace(-2,2,1000); % rad/hr
 s = 1j * w; 
 
 figure;
