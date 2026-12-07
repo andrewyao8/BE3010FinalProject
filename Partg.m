@@ -1,10 +1,9 @@
 % Final Project part g
-% four unknown patients from the TAs, same controller as part f
+% four unknown patients, same controller as part f
 % (PI with the integral stopping when the pump is saturated)
-% type the TAs' numbers into the table below and run
 
 % one row per patient: alpha (1/hr), beta (units/(hr*g)), gamma (g/(hr*units)), eta (1/hr)
-P = [ 2.0  0.00  0.25  1.2      % <- replace with the TAs' patients
+P = [ 2.0  0.00  0.25  1.2      % <- replace with the given numbers patients
       1.0  0.01  0.15  0.8
       0.7  0.00  0.22  1.1
       0.9  0.00  0.20  1.5 ];
@@ -73,7 +72,7 @@ for r = 1:npat
   Y(r, :) = y;
   Q(r, :) = q;
 
-  % numbers for the demo
+  % numbers for demo
   in_range = all(y >= 0.8 & y <= 1.3);
   fprintf('patient %d: glucose %.3f to %.3f g/L, in 0.8-1.3 all night = %d\n', ...
           r, min(y), max(y), in_range);
