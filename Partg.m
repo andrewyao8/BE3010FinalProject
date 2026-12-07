@@ -3,10 +3,10 @@
 % (PI with the integral stopping when the pump is saturated)
 
 % one row per patient: alpha (1/hr), beta (units/(hr*g)), gamma (g/(hr*units)), eta (1/hr)
-P = [ 2.0  0.00  0.25  1.2      % <- replace with the given numbers patients
-      1.0  0.01  0.15  0.8
-      0.7  0.00  0.22  1.1
-      0.9  0.00  0.20  1.5 ];
+P = [ 2.2  0.00  0.20  1.0      % values given in class
+      2.3  0.00  0.25  0.5
+      1.5  0.01  0.10  0.7
+      0.6  0.00  0.23  1.6 ];
 npat = size(P, 1);
 
 % controller from part f
