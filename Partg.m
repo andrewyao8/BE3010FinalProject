@@ -90,8 +90,8 @@ for r = 1:npat
   % we care about the patient's blood glucose staying between 0.8 and 1.3 g/L
   plot(ax(1), [0 T], [0.8 0.8], 'k--');
   plot(ax(1), [0 T], [1.3 1.3], 'k--');
-  set(ax(1), 'YLim', [0.4 1.7], 'YColor', 'b', 'XLim', [0 T]);
-  set(ax(2), 'YLim', [0 1.15*max(Q(r, :))], 'YColor', 'r', 'XLim', [0 T]);
+  set(ax(1), 'YLim', [0.4 1.7], 'YTickMode', 'auto', 'YColor', 'b', 'XLim', [0 T]);
+  set(ax(2), 'YLim', [0 1.15*max(Q(r, :))], 'YTickMode', 'auto', 'YColor', 'r', 'XLim', [0 T]);
   ylabel(ax(1), 'glucose y(t) [g/L]');
   ylabel(ax(2), 'pump q(t) [g/(L hr)]');
   xlabel(ax(1), 'time asleep [hr]');
